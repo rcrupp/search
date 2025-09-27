@@ -1,0 +1,11 @@
+name,age,city,occupation,email,phone,department,salary,start_date
+John Doe,28,New York,Software Engineer,john.doe@example.com,555-0101,Engineering,95000,2021-03-15
+Jane Smith,32,San Francisco,Product Manager,jane.smith@example.com,555-0102,Product,110000,2020-07-20
+Bob Johnson,45,Chicago,Sales Director,bob.johnson@example.com,555-0103,Sales,125000,2019-01-10
+Alice Williams,29,Boston,Data Scientist,alice.williams@example.com,555-0104,Analytics,105000,2021-09-01
+Charlie Brown,38,Seattle,DevOps Engineer,charlie.brown@example.com,555-0105,Infrastructure,98000,2020-02-28
+Diana Prince,35,Los Angeles,Marketing Manager,diana.prince@example.com,555-0106,Marketing,92000,2019-11-15
+Edward Norton,41,Denver,Financial Analyst,edward.norton@example.com,555-0107,Finance,87000,2018-06-30
+Fiona Green,27,Austin,UX Designer,fiona.green@example.com,555-0108,Design,89000,2022-01-05
+George Hill,33,Portland,Backend Developer,george.hill@example.com,555-0109,Engineering,96000,2020-10-12
+Helen Clark,39,Miami,HR Manager,helen.clark@example.com,555-0110,Human Resources,85000,2019-04-22
